@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.DS_Store
+out
+website/
+docs-minimind/
+
+# Local editor settings
+.vscode/
+
+# Local training artifacts
+*.pth
+*.pt
+*.ckpt
+
+# Local model weights
+*.safetensors
+
+# Local dataset files
+dataset/*.jsonl
+
+# Local metadata / temp files
+**/.msc
+**/.mv
+**/._____temp/
+
+# Local symlink for convenience
+scripts/minimind-3
